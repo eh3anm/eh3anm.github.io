@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>احسان خدادوست | مهندس کامپیوتر و توسعه‌دهنده Backend</title>
+    <meta name="description" content="پورتفولیو و لندینگ پیج احسان خدادوست (Ehsan Khodadust) — مهندس کامپیوتر و توسعه‌دهنده ارشد Backend، هوش مصنوعی و نرم‌افزار.">
+    <meta name="keywords" content="احسان خدادوست, Ehsan Khodadust, توسعه دهنده بک اند, Backend Developer, مهندسی کامپیوتر, Laravel, Python, AI-PLATE, YOLO">
+    <meta name="author" content="احسان خدادوست">
+    
+    <!-- Open Graph tags -->
+    <meta property="og:title" content="احسان خدادوست | مهندس کامپیوتر و توسعه‌دهنده نرم‌افزار">
+    <meta property="og:description" content="پورتفولیو و رزومه فنی احسان خدادوست — توسعه‌دهنده سیستم‌های Backend، هوش مصنوعی و اپلیکیشن‌های وب.">
+    <meta property="og:image" content="https://eh3ano-0.github.io/assets/ehsan-profile.png">
+    <meta property="og:url" content="https://eh3ano-0.github.io/">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter card tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="احسان خدادوست | مهندس کامپیوتر و توسعه‌دهنده نرم‌افزار">
+    <meta name="twitter:description" content="پورتفولیو و رزومه فنی احسان خدادوست — متخصص Backend و هوش مصنوعی">
+    <meta name="twitter:image" content="https://eh3ano-0.github.io/assets/ehsan-profile.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://eh3ano-0.github.io/">
+    
+    <!-- JSON-LD structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "Person",
+      "name": "احسان خدادوست",
+      "alternateName": "Ehsan Khodadust",
+      "jobTitle": "مهندس کامپیوتر و توسعه‌دهنده نرم‌افزار",
+      "url": "https://eh3ano-0.github.io/",
+      "image": "https://eh3ano-0.github.io/assets/ehsan-profile.png",
+      "sameAs": [
+        "https://github.com/eh3ano-0",
+        "https://t.me/eh3ano_0",
+        "https://www.youtube.com/@eh3ano_0",
+        "https://www.linkedin.com/in/eh3ano-0/"
+      ],
+      "knowsAbout": ["PHP", "Laravel", "Python", "Django", "FastAPI", "C++", "YOLOv5", "PyTorch", "MySQL", "Docker", "Linux"]
+    }
+    </script>
+    
+    <!-- Google Fonts: Vazirmatn & Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon SVG -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%236366f1'/><stop offset='100%25' stop-color='%2306b6d4'/></linearGradient></defs><rect width='100' height='100' rx='25' fill='%23090a0f'/><rect width='100' height='100' rx='25' fill='none' stroke='url(%23g)' stroke-width='4'/><text x='50' y='68' font-family='sans-serif' font-size='56' font-weight='900' fill='url(%23g)' text-anchor='middle'>E</text></svg>">
+</head>
+<body>
+    <!-- Preloader Screen -->
+    <div class="preloader" id="preloader">
+      <div class="preloader__content">
+        <div class="preloader__logo">
+          <span class="preloader__logo-text">EK</span>
+          <span class="preloader__dot"></span>
+        </div>
+        <div class="preloader__bar">
+          <div class="preloader__progress"></div>
+        </div>
+        <div class="preloader__subtitle" data-i18n="preloader.subtitle">Ehsan Khodadust • Portfolio</div>
+      </div>
+    </div>
+
+    <!-- Custom Desktop Cursor -->
+    <div class="custom-cursor" id="custom-cursor">
+      <div class="custom-cursor__dot"></div>
+      <div class="custom-cursor__ring"></div>
+    </div>
+
+    <!-- Background Ambient Glow Mesh -->
+    <div class="ambient-glow ambient-glow--top"></div>
+    <div class="ambient-glow ambient-glow--middle"></div>
+    <div class="ambient-glow ambient-glow--bottom"></div>
+    <div class="ambient-grid-pattern"></div>
+
+    <!-- Master Header / Floating Island Navbar -->
+    <header class="header" id="header">
+      <div class="header__inner">
+        <!-- Brand Logo & Live Status -->
+        <div class="header__brand">
+          <a href="#hero" class="brand-logo" aria-label="Ehsan Khodadust Homepage">
+            <span class="brand-logo__symbol">EK</span>
+            <span class="brand-logo__dot"></span>
+          </a>
+          <div class="status-badge" title="Status: Open to Work">
+            <span class="status-badge__dot"></span>
+            <span class="status-badge__text" data-i18n="header.status">آماده همکاری</span>
+          </div>
+        </div>
+
+        <!-- Desktop Navigation Menu -->
+        <nav class="header__nav" id="desktop-nav" aria-label="Main Navigation">
+          <ul class="nav-links">
+            <li><a href="#hero" class="nav-link active"><i class="bi bi-house-door"></i><span data-i18n="nav.hero">خانه</span></a></li>
+            <li><a href="#about" class="nav-link"><i class="bi bi-person"></i><span data-i18n="nav.about">درباره من</span></a></li>
+            <li><a href="#what-i-do" class="nav-link"><i class="bi bi-cpu"></i><span data-i18n="nav.whatIdo">تخصص‌ها</span></a></li>
+            <li><a href="#skills" class="nav-link"><i class="bi bi-code-slash"></i><span data-i18n="nav.skills">مهارت‌ها</span></a></li>
+            <li><a href="#projects" class="nav-link"><i class="bi bi-layers"></i><span data-i18n="nav.projects">پروژه‌ها</span></a></li>
+            <li><a href="#experience" class="nav-link"><i class="bi bi-briefcase"></i><span data-i18n="nav.experience">سوابق</span></a></li>
+            <li><a href="#why-me" class="nav-link"><i class="bi bi-stars"></i><span data-i18n="nav.whyMe">چرا من؟</span></a></li>
+            <li><a href="#contact" class="nav-link"><i class="bi bi-chat-dots"></i><span data-i18n="nav.contact">تماس</span></a></li>
+          </ul>
+        </nav>
+
+        <!-- Right Actions: Theme, Language Switch & CTA -->
+        <div class="header__actions">
+          <!-- Dark / Light Theme Toggle Button -->
+          <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark and light theme" title="Toggle Theme">
+            <i class="bi bi-moon-stars-fill theme-icon-dark"></i>
+            <i class="bi bi-sun-fill theme-icon-light"></i>
+          </button>
+
+          <!-- Animated Language Toggle Pill -->
+          <div class="lang-toggle-wrapper">
+            <button class="lang-toggle-btn" id="lang-switch" aria-label="Toggle language between Persian and English">
+              <span class="lang-toggle-btn__indicator"></span>
+              <span class="lang-toggle-btn__label lang-toggle-btn__label--fa">FA</span>
+              <span class="lang-toggle-btn__label lang-toggle-btn__label--en">EN</span>
+            </button>
+          </div>
+
+          <!-- Direct CTA Button -->
+          <a href="#contact" class="btn btn--header-cta">
+            <span data-i18n="nav.cta">ارتباط مستقیم</span>
+            <i class="bi bi-arrow-left-short cta-icon-dir"></i>
+          </a>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button class="menu-toggle-btn" id="menu-toggle-btn" aria-label="Open mobile menu" aria-expanded="false">
+            <span class="menu-toggle-btn__bar"></span>
+            <span class="menu-toggle-btn__bar"></span>
+            <span class="menu-toggle-btn__bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer Overlay & Navigation -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="mobile-drawer__backdrop" id="mobile-drawer-backdrop"></div>
+      <div class="mobile-drawer__panel">
+        <div class="mobile-drawer__header">
+          <div class="status-badge">
+            <span class="status-badge__dot"></span>
+            <span class="status-badge__text" data-i18n="header.status">آماده همکاری</span>
+          </div>
+          <button class="mobile-drawer__close" id="mobile-drawer-close" aria-label="Close menu">
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+        <ul class="mobile-nav-links">
+          <li><a href="#hero" class="mobile-nav-link"><i class="bi bi-house-door"></i><span data-i18n="nav.hero">خانه</span></a></li>
+          <li><a href="#about" class="mobile-nav-link"><i class="bi bi-person"></i><span data-i18n="nav.about">درباره من</span></a></li>
+          <li><a href="#what-i-do" class="mobile-nav-link"><i class="bi bi-cpu"></i><span data-i18n="nav.whatIdo">تخصص‌ها</span></a></li>
+          <li><a href="#skills" class="mobile-nav-link"><i class="bi bi-code-slash"></i><span data-i18n="nav.skills">مهارت‌ها</span></a></li>
+          <li><a href="#projects" class="mobile-nav-link"><i class="bi bi-layers"></i><span data-i18n="nav.projects">پروژه‌ها</span></a></li>
+          <li><a href="#experience" class="mobile-nav-link"><i class="bi bi-briefcase"></i><span data-i18n="nav.experience">سوابق</span></a></li>
+          <li><a href="#why-me" class="mobile-nav-link"><i class="bi bi-stars"></i><span data-i18n="nav.whyMe">چرا من؟</span></a></li>
+          <li><a href="#contact" class="mobile-nav-link"><i class="bi bi-chat-dots"></i><span data-i18n="nav.contact">تماس</span></a></li>
+        </ul>
+        <div class="mobile-drawer__footer">
+          <div class="mobile-drawer__socials">
+            <a href="https://github.com/eh3ano-0" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="https://t.me/eh3ano_0" target="_blank" rel="noopener" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+            <a href="https://www.youtube.com/@eh3ano_0" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="https://www.linkedin.com/in/eh3ano-0/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+          <a href="#contact" class="btn btn--primary btn--full"><span data-i18n="nav.cta">ارتباط مستقیم</span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <main id="main-content">
+      
+      <!-- HERO SECTION -->
+      <section class="hero-section" id="hero">
+        <div class="container">
+          <div class="hero-grid">
+            
+            <!-- Hero Content (Text & CTAs) -->
+            <div class="hero-content">
+              <!-- Top Tech Pill Badge -->
+              <div class="hero-pill-badge reveal">
+                <span class="hero-pill-badge__icon"><i class="bi bi-terminal-fill"></i></span>
+                <span class="hero-pill-badge__text" data-i18n="hero.badge">مهندس کامپیوتر و متخصص Backend</span>
+              </div>
+
+              <!-- Main Hero Heading -->
+              <h1 class="hero-title reveal">
+                <span class="hero-title__greeting" data-i18n="hero.greeting">سلام، من</span>
+                <span class="hero-title__name gradient-text" data-i18n="hero.name">احسان خدادوست</span>
+                <span class="hero-title__role" data-i18n="hero.role">هستم</span>
+              </h1>
+
+              <!-- Dynamic Typewriter Subtitle -->
+              <div class="hero-typewriter-box reveal">
+                <span class="typewriter-prefix" data-i18n="hero.typewriterPrefix">توسعه‌دهنده </span>
+                <span class="typewriter-text gradient-text" id="typed-text">سیستم‌های Backend</span>
+                <span class="typewriter-cursor">|</span>
+              </div>
+
+              <!-- Description for Technical & Non-Technical Visitors -->
+              <p class="hero-description reveal" data-i18n="hero.description">
+                مهندس نرم‌افزاری که تمرکزش روی حل مسائل واقعی، ساخت سیستم‌های پایدار و مقیاس‌پذیر و تبدیل ایده‌ها به کدهای تمیز و کارآمد است. به ابزار خاصی تعصب ندارم؛ هر نیازی را با مناسب‌ترین تکنولوژی برطرف می‌کنم.
+              </p>
+
+              <!-- Core Stack Tags Strip -->
+              <div class="hero-stack reveal">
+                <span class="stack-label" data-i18n="hero.stackLabel">تکنولوژی‌های کلیدی:</span>
+                <div class="stack-tags">
+                  <span class="stack-tag"><i class="bi bi-filetype-php"></i> PHP / Laravel</span>
+                  <span class="stack-tag"><i class="bi bi-filetype-py"></i> Python / Django</span>
+                  <span class="stack-tag"><i class="bi bi-database"></i> MySQL</span>
+                  <span class="stack-tag"><i class="bi bi-cpu"></i> AI & YOLO</span>
+                  <span class="stack-tag"><i class="bi bi-ubuntu"></i> Linux</span>
+                </div>
+              </div>
+
+              <!-- Hero Actions / CTAs -->
+              <div class="hero-actions reveal">
+                <a href="#contact" class="btn btn--primary btn--glow">
+                  <i class="bi bi-send-fill"></i>
+                  <span data-i18n="hero.cta.contact">شروع همکاری</span>
+                </a>
+                <a href="#projects" class="btn btn--glass">
+                  <i class="bi bi-grid-fill"></i>
+                  <span data-i18n="hero.cta.projects">مشاهده پروژه‌ها</span>
+                </a>
+                <a href="https://github.com/eh3ano-0" target="_blank" rel="noopener" class="btn btn--icon-glass" aria-label="GitHub Profile" title="GitHub">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Hero Portrait with Seamless Blend, Orbiting Jelly Skill Bubbles & Marquee Subtitle -->
+            <div class="hero-visual reveal" id="hero-visual-tilt">
+              <div class="hero-stage">
+                <!-- Ambient Pulsing Glow Aura Behind Character -->
+                <div class="hero-stage__aura"></div>
+                <div class="hero-stage__mesh-ring"></div>
+
+                <!-- Seamless Portrait Container with Bottom Fade Mask -->
+                <div class="hero-stage__portrait-wrap">
+                  <img src="assets/ehsan-profile.png" alt="احسان خدادوست - Ehsan Khodadust" class="hero-stage__portrait" width="577" height="687" loading="eager" onerror="this.src='https://images.unsplash.com/photo-1534972195531-a756b1126ef2?q=80&w=800&auto=format&fit=crop';">
+                </div>
+
+                <!-- Orbiting Jelly Skill Capsules (Positioned around silhouette without overlapping) -->
+                <div class="jelly-pill jelly-pill--1" title="PHP & Laravel">
+                  <div class="jelly-pill__icon"><i class="bi bi-filetype-php"></i></div>
+                  <span class="jelly-pill__text">Laravel / PHP</span>
+                </div>
+
+                <div class="jelly-pill jelly-pill--2" title="Python & AI">
+                  <div class="jelly-pill__icon"><i class="bi bi-filetype-py"></i></div>
+                  <span class="jelly-pill__text">Python / Django</span>
+                </div>
+
+                <div class="jelly-pill jelly-pill--3" title="YOLOv5 & Computer Vision">
+                  <div class="jelly-pill__icon"><i class="bi bi-eye-fill"></i></div>
+                  <span class="jelly-pill__text">YOLOv5 & AI</span>
+                </div>
+
+                <div class="jelly-pill jelly-pill--4" title="Linux & Bash Terminal">
+                  <div class="jelly-pill__icon"><i class="bi bi-ubuntu"></i></div>
+                  <span class="jelly-pill__text">Linux & Bash</span>
+                </div>
+
+                <div class="jelly-pill jelly-pill--5" title="Relational Database Systems">
+                  <div class="jelly-pill__icon"><i class="bi bi-database-fill-gear"></i></div>
+                  <span class="jelly-pill__text">MySQL / DB</span>
+                </div>
+
+                <div class="jelly-pill jelly-pill--6" title="C++ & REST APIs">
+                  <div class="jelly-pill__icon"><i class="bi bi-cpu-fill"></i></div>
+                  <span class="jelly-pill__text">C++ & REST</span>
+                </div>
+              </div>
+
+              <!-- Infinite Marquee Ticker Subtitle under Portrait -->
+              <div class="hero-ticker-container">
+                <div class="hero-ticker-track" id="hero-ticker-track">
+                  <!-- Injected via script.js -->
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Scroll Down Cue -->
+        <div class="scroll-cue">
+          <a href="#about" aria-label="Scroll to About section">
+            <span data-i18n="hero.scroll">اسکرول کنید</span>
+            <div class="scroll-cue__mouse">
+              <div class="scroll-cue__wheel"></div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION (BENTO GRID & LIVE METRIC COUNTERS) -->
+      <section class="section section--about" id="about">
+        <div class="container">
+          <!-- Section Title Header -->
+          <div class="section-head reveal">
+            <div class="section-badge">
+              <i class="bi bi-person-lines-fill"></i>
+              <span data-i18n="about.tag">درباره من</span>
+            </div>
+            <h2 class="section-title" data-i18n="about.title">کمی بیشتر با من آشنا شوید</h2>
+            <p class="section-subtitle" data-i18n="about.subtitle">ترکیب تفکر مهندسی، تمرکز بر نیازمندی واقعی و کدنویسی ساختاریافته</p>
+          </div>
+
+          <!-- Live Metrics Counter Strip -->
+          <div class="metrics-strip reveal">
+            <div class="metric-box">
+              <div class="metric-box__num"><span class="counter" data-target="12">0</span><span class="metric-box__plus">+</span></div>
+              <div class="metric-box__label" data-i18n="about.metricRepos">مخزن و پروژه در GitHub</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-box__num"><span class="counter" data-target="4">0</span><span class="metric-box__plus" data-i18n="about.metricStudyUnit"> سال</span></div>
+              <div class="metric-box__label" data-i18n="about.metricStudy">تحصیل مهندسی نرم‌افزار</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-box__num"><span class="counter" data-target="8">0</span><span class="metric-box__plus">+</span></div>
+              <div class="metric-box__label" data-i18n="about.metricTechs">فناوری و فریم‌ورک اصلی</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-box__num"><span id="dynamic-age-counter">۲۲</span><span class="metric-box__plus" data-i18n="about.metricAgeUnit"> ساله</span></div>
+              <div class="metric-box__label" data-i18n="about.metricAge">سن</div>
+            </div>
+          </div>
+
+          <!-- Bento Grid Layout -->
+          <div class="bento-grid">
+            
+            <!-- Large Story Card -->
+            <div class="bento-card bento-card--story reveal">
+              <div class="bento-card__header">
+                <div class="bento-card__icon-box"><i class="bi bi-chat-square-quote-fill"></i></div>
+                <h3 class="bento-card__title" data-i18n="about.storyTitle">مسیر و رویکرد من</h3>
+              </div>
+              <div class="bento-card__body">
+                <p data-i18n="about.p1">من احسان خدادوست هستم، فارغ‌التحصیل مهندسی کامپیوتر — گرایش نرم‌افزار از دانشگاه بزرگمهر قائنات. هدف من از برنامه‌نویسی، تولید کدهایی است که ارزش تجاری واقعی خلق کنند و بار کاری کسب‌وکارها را کاهش دهند.</p>
+                <p data-i18n="about.p2">بخش عمده فعالیت و تمرکز حرفه‌ای من روی طراحی معماری پایگاه داده، سیستم‌های Backend با فریم‌ورک‌های مدرن PHP (Laravel) و پایتون (Django/FastAPI) و پیاده‌سازی مدل‌های یادگیری عمیق در زمینه بینایی ماشین است.</p>
+                <p data-i18n="about.p3">کار با سیستم‌عامل‌های لینوکسی (Ubuntu و Arch Linux) و تسلط بر ابزارهای خط فرمان به من کمک می‌کند تا دید عمیق‌تری نسبت به عملکرد سرور، دپلوی و پایداری سیستم‌ها داشته باشم.</p>
+              </div>
+            </div>
+
+            <!-- Detail Specs Bento Item -->
+            <div class="bento-card bento-card--specs reveal">
+              <div class="bento-card__header">
+                <div class="bento-card__icon-box"><i class="bi bi-card-checklist"></i></div>
+                <h3 class="bento-card__title" data-i18n="about.specsTitle">مشخصات کلیدی</h3>
+              </div>
+              <div class="specs-list">
+                <div class="spec-row">
+                  <span class="spec-label" data-i18n="about.detail.name">نام و نام‌خانوادگی:</span>
+                  <span class="spec-value" data-i18n="about.detail.nameVal">احسان خدادوست</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-label" data-i18n="about.detail.age">سن:</span>
+                  <span class="spec-value highlight-num" id="dynamic-age">۲۲ سال</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-label" data-i18n="about.detail.degree">مدرک تحصیلی:</span>
+                  <span class="spec-value" data-i18n="about.detail.degreeVal">مهندسی کامپیوتر — نرم‌افزار</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-label" data-i18n="about.detail.focus">زمینه اصلی:</span>
+                  <span class="spec-value" data-i18n="about.detail.focusVal">توسعه Backend & سیستم‌ها</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-label" data-i18n="about.detail.personality">تیپ شخصیتی:</span>
+                  <span class="spec-value font-mono" data-i18n="about.detail.personalityVal">ISTP (تحلیل‌گر و عمل‌گرا)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- University Mini Card -->
+            <div class="bento-card bento-card--mini reveal">
+              <div class="bento-mini-icon"><i class="bi bi-mortarboard-fill"></i></div>
+              <div>
+                <h4 class="bento-mini-title" data-i18n="about.uniTitle">دانشگاه بزرگمهر قائنات</h4>
+                <p class="bento-mini-desc" data-i18n="about.uniDesc">کارشناسی مهندسی نرم‌افزار (۱۴۰۱ — ۱۴۰۵)</p>
+              </div>
+            </div>
+
+            <!-- Linux / Philosophy Mini Card -->
+            <div class="bento-card bento-card--mini reveal">
+              <div class="bento-mini-icon"><i class="bi bi-terminal"></i></div>
+              <div>
+                <h4 class="bento-mini-title" data-i18n="about.osTitle">محیط توسعه و ابزار</h4>
+                <p class="bento-mini-desc" data-i18n="about.osDesc">لینوکس روزمره، گیت و معماری ماژولار</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- WHAT I DO / SERVICES SECTION -->
+      <section class="section section--services" id="what-i-do">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-badge">
+              <i class="bi bi-gear-wide-connected"></i>
+              <span data-i18n="whatido.tag">تخصص‌ها</span>
+            </div>
+            <h2 class="section-title" data-i18n="whatido.title">چه کارهایی می‌توانم برای شما انجام دهم؟</h2>
+            <p class="section-subtitle" data-i18n="whatido.subtitle">ارائه راهکارهای جامع فنی از طراحی دیتابیس تا پیاده‌سازی هوش مصنوعی</p>
+          </div>
+
+          <div class="services-grid">
+            
+            <!-- Service 1: Backend -->
+            <div class="service-card reveal">
+              <div class="service-card__icon-wrapper">
+                <i class="bi bi-server"></i>
+              </div>
+              <h3 class="service-card__title" data-i18n="whatido.backend.title">توسعه Backend و میکروسرویس</h3>
+              <p class="service-card__desc" data-i18n="whatido.backend.desc">طراحی و پیاده‌سازی منطق سرور، پردازش داده‌ها، احراز هویت امن و ساختارهای مقیاس‌پذیر با Laravel و Python.</p>
+              <div class="service-card__techs">
+                <span>PHP</span><span>Laravel</span><span>Python</span><span>Django</span>
+              </div>
+            </div>
+
+            <!-- Service 2: Web Apps -->
+            <div class="service-card reveal">
+              <div class="service-card__icon-wrapper">
+                <i class="bi bi-globe2"></i>
+              </div>
+              <h3 class="service-card__title" data-i18n="whatido.web.title">توسعه برنامه‌های تحت وب</h3>
+              <p class="service-card__desc" data-i18n="whatido.web.desc">پیاده‌سازی پنل‌های مدیریت، پلتفرم‌های تعاملی و وب‌اپلیکیشن‌های کامل با فرانت‌اند مدرن و ریسپانسیو.</p>
+              <div class="service-card__techs">
+                <span>JavaScript</span><span>React</span><span>Vue</span><span>Bootstrap</span>
+              </div>
+            </div>
+
+            <!-- Service 3: REST API -->
+            <div class="service-card reveal">
+              <div class="service-card__icon-wrapper">
+                <i class="bi bi-braces-asterisk"></i>
+              </div>
+              <h3 class="service-card__title" data-i18n="whatido.api.title">طراحی و توسعه REST API</h3>
+              <p class="service-card__desc" data-i18n="whatido.api.desc">طراحی وب‌سرویس‌های استاندارد، پرسرعت و دارای مستندات کامل جهت اتصال کلاینت‌های وب، موبایل و سرویس‌های خارجی.</p>
+              <div class="service-card__techs">
+                <span>RESTful</span><span>FastAPI</span><span>JSON</span><span>JWT</span>
+              </div>
+            </div>
+
+            <!-- Service 4: Database -->
+            <div class="service-card reveal">
+              <div class="service-card__icon-wrapper">
+                <i class="bi bi-database-fill-gear"></i>
+              </div>
+              <h3 class="service-card__title" data-i18n="whatido.db.title">معماری و بهینه‌سازی دیتابیس</h3>
+              <p class="service-card__desc" data-i18n="whatido.db.desc">طراحی جداول رابطه‌ای، بهینه‌سازی کوئری‌های سنگین، ایندکس‌گذاری و نگهداری دیتابیس‌های MySQL و PostgreSQL.</p>
+              <div class="service-card__techs">
+                <span>MySQL</span><span>PostgreSQL</span><span>SQLite</span><span>Indexing</span>
+              </div>
+            </div>
+
+            <!-- Service 5: AI & Vision -->
+            <div class="service-card reveal">
+              <div class="service-card__icon-wrapper">
+                <i class="bi bi-eye-fill"></i>
+              </div>
+              <h3 class="service-card__title" data-i18n="whatido.ai.title">هوش مصنوعی و بینایی ماشین</h3>
+              <p class="service-card__desc" data-i18n="whatido.ai.desc">پیاده‌سازی مدل‌های پردازش تصویر و تشخیص اشیاء (Object Detection) مانند تشخیص پلاک با مدل‌های YOLO و PyTorch.</p>
+              <div class="service-card__techs">
+                <span>YOLOv5</span><span>PyTorch</span><span>OpenCV</span><span>Computer Vision</span>
+              </div>
+            </div>
+
+            <!-- Service 6: WordPress -->
+            <div class="service-card reveal">
+              <div class="service-card__icon-wrapper">
+                <i class="bi bi-wordpress"></i>
+              </div>
+              <h3 class="service-card__title" data-i18n="whatido.wp.title">توسعه و سفارشی‌سازی وردپرس</h3>
+              <p class="service-card__desc" data-i18n="whatido.wp.desc">توسعه قابلیت‌های سفارشی، بهینه‌سازی سرعت و امنیت سایت‌های وردپرسی و سازمانی برای مشتریان تجاری.</p>
+              <div class="service-card__techs">
+                <span>WordPress</span><span>PHP Plugins</span><span>WooCommerce</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section class="section section--skills" id="skills">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-badge">
+              <i class="bi bi-tools"></i>
+              <span data-i18n="skills.tag">مهارت‌ها</span>
+            </div>
+            <h2 class="section-title" data-i18n="skills.title">تکنولوژی‌ها و ابزارهای مورد استفاده</h2>
+            <p class="section-subtitle" data-i18n="skills.subtitle">ابزارهایی که برای ساخت سیستم‌های قدرتمند و پایدار استفاده می‌کنم</p>
+          </div>
+
+          <div class="skills-container">
+            
+            <!-- Category 1: Core Languages -->
+            <div class="skill-category-card skill-category-card--featured reveal">
+              <div class="skill-category-card__header">
+                <i class="bi bi-code-square"></i>
+                <h3 data-i18n="skills.group.core">زبان‌های اصلی برنامه‌نویسی</h3>
+              </div>
+              <div class="skill-tags-group">
+                <div class="skill-pill skill-pill--gold">
+                  <span class="skill-pill__name">PHP</span>
+                  <span class="skill-pill__badge" data-i18n="skills.badge.core">اصلی</span>
+                </div>
+                <div class="skill-pill skill-pill--gold">
+                  <span class="skill-pill__name">Python</span>
+                  <span class="skill-pill__badge" data-i18n="skills.badge.core">اصلی</span>
+                </div>
+                <div class="skill-pill skill-pill--gold">
+                  <span class="skill-pill__name">C++</span>
+                  <span class="skill-pill__badge" data-i18n="skills.badge.system">سیستمی</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Category 2: Backend -->
+            <div class="skill-category-card reveal">
+              <div class="skill-category-card__header">
+                <i class="bi bi-hdd-network"></i>
+                <h3 data-i18n="skills.group.backend">فریم‌ورک‌های Backend</h3>
+              </div>
+              <div class="skill-tags-group">
+                <span class="skill-pill">Laravel</span>
+                <span class="skill-pill">Django</span>
+                <span class="skill-pill">FastAPI</span>
+                <span class="skill-pill">Flask</span>
+                <span class="skill-pill">RESTful API</span>
+              </div>
+            </div>
+
+            <!-- Category 3: Frontend -->
+            <div class="skill-category-card reveal">
+              <div class="skill-category-card__header">
+                <i class="bi bi-browser-chrome"></i>
+                <h3 data-i18n="skills.group.frontend">فرانت‌اند و رابط کاربری</h3>
+              </div>
+              <div class="skill-tags-group">
+                <span class="skill-pill">HTML5</span>
+                <span class="skill-pill">CSS3</span>
+                <span class="skill-pill">JavaScript (ES6+)</span>
+                <span class="skill-pill">React</span>
+                <span class="skill-pill">Next.js</span>
+                <span class="skill-pill">Vue.js</span>
+                <span class="skill-pill">Tailwind CSS</span>
+                <span class="skill-pill">Bootstrap</span>
+              </div>
+            </div>
+
+            <!-- Category 4: Databases -->
+            <div class="skill-category-card reveal">
+              <div class="skill-category-card__header">
+                <i class="bi bi-database"></i>
+                <h3 data-i18n="skills.group.db">پایگاه داده‌ها</h3>
+              </div>
+              <div class="skill-tags-group">
+                <span class="skill-pill">MySQL</span>
+                <span class="skill-pill">PostgreSQL</span>
+                <span class="skill-pill">SQLite</span>
+                <span class="skill-pill">Database Design</span>
+              </div>
+            </div>
+
+            <!-- Category 5: AI & Machine Learning -->
+            <div class="skill-category-card reveal">
+              <div class="skill-category-card__header">
+                <i class="bi bi-cpu-fill"></i>
+                <h3 data-i18n="skills.group.ai">هوش مصنوعی و بینایی ماشین</h3>
+              </div>
+              <div class="skill-tags-group">
+                <span class="skill-pill">YOLO (v5)</span>
+                <span class="skill-pill">PyTorch</span>
+                <span class="skill-pill">OpenCV</span>
+                <span class="skill-pill">Machine Learning</span>
+                <span class="skill-pill">Computer Vision</span>
+              </div>
+            </div>
+
+            <!-- Category 6: Dev Tools & OS -->
+            <div class="skill-category-card reveal">
+              <div class="skill-category-card__header">
+                <i class="bi bi-terminal-fill"></i>
+                <h3 data-i18n="skills.group.tools">ابزارهای مهندسی و سرور</h3>
+              </div>
+              <div class="skill-tags-group">
+                <span class="skill-pill">Linux (Ubuntu, Arch)</span>
+                <span class="skill-pill">Git & GitHub</span>
+                <span class="skill-pill">Docker</span>
+                <span class="skill-pill">Bash Scripting</span>
+                <span class="skill-pill">VS Code & Neovim</span>
+              </div>
+            </div>
+
+            <!-- Category 7: Other Skills -->
+            <div class="skill-category-card reveal">
+              <div class="skill-category-card__header">
+                <i class="bi bi-stars"></i>
+                <h3 data-i18n="skills.group.other">سایر زمینه‌ها و مهارت‌ها</h3>
+              </div>
+              <div class="skill-tags-group">
+                <span class="skill-pill">WordPress</span>
+                <span class="skill-pill">Kotlin</span>
+                <span class="skill-pill">Dart & Android</span>
+                <span class="skill-pill">Arduino</span>
+                <span class="skill-pill">Figma</span>
+                <span class="skill-pill">Canva</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <section class="section section--projects" id="projects">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-badge">
+              <i class="bi bi-folder-check"></i>
+              <span data-i18n="projects.tag">نمونه‌کارها</span>
+            </div>
+            <h2 class="section-title" data-i18n="projects.title">پروژه‌های شاخص و توسعه داده شده</h2>
+            <p class="section-subtitle" data-i18n="projects.subtitle">مجموعه‌ای از پروژه‌های هوش مصنوعی، وب‌اپلیکیشن‌ها و سیستم‌های کاربردی</p>
+          </div>
+
+          <!-- Project Filter Pills -->
+          <div class="projects-filter-bar reveal">
+            <button class="filter-pill active" data-filter="all" data-i18n="projects.filter.all">همه پروژه‌ها</button>
+            <button class="filter-pill" data-filter="ai" data-i18n="projects.filter.ai">هوش مصنوعی</button>
+            <button class="filter-pill" data-filter="backend" data-i18n="projects.filter.backend">بک‌اند و CRUD</button>
+            <button class="filter-pill" data-filter="web" data-i18n="projects.filter.web">وب‌اپلیکیشن</button>
+            <button class="filter-pill" data-filter="other" data-i18n="projects.filter.other">سایر پروژه‌ها</button>
+          </div>
+
+          <!-- Container for Dynamic Project Rendering -->
+          <div class="projects-wrapper">
+            <!-- Featured Card Container (AI-PLATE) -->
+            <div id="projects-featured" class="reveal"></div>
+            
+            <!-- Standard Grid Container -->
+            <div id="projects-grid" class="projects-grid reveal"></div>
+            
+            <!-- Compact Minor Projects Container -->
+            <div id="projects-compact" class="projects-compact-box reveal"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE & UNIVERSITY SECTION -->
+      <section class="section section--experience" id="experience">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-badge">
+              <i class="bi bi-briefcase-fill"></i>
+              <span data-i18n="experience.tag">سوابق</span>
+            </div>
+            <h2 class="section-title" data-i18n="experience.title">تجربه حرفه‌ای و فعالیت‌های دانشگاهی</h2>
+            <p class="section-subtitle" data-i18n="experience.subtitle">مسیر کاری و پروژه‌های شاخص در مقیاس دانشگاهی و شرکتی</p>
+          </div>
+
+          <div class="experience-grid">
+            
+            <!-- Work Experience Block -->
+            <div class="timeline-block reveal">
+              <div class="timeline-block__header">
+                <i class="bi bi-building-check"></i>
+                <h3 data-i18n="experience.work.title">سوابق کاری</h3>
+              </div>
+              <div class="timeline-items">
+                <div class="timeline-card">
+                  <div class="timeline-card__pin"></div>
+                  <div class="timeline-card__content">
+                    <span class="timeline-card__badge" data-i18n="experience.rabo.company">شرکت رابو (Rabo)</span>
+                    <h4 class="timeline-card__role" data-i18n="experience.rabo.role">توسعه‌دهنده Backend</h4>
+                    <p class="timeline-card__desc" data-i18n="experience.rabo.desc">
+                      توسعه سامانه‌های پایدار سمت سرور با فریم‌ورک لاراول (Laravel) و مدیریت و توسعه پروژه‌های وردپرسی. پیاده‌سازی منطق‌های تجاری، ساخت API برای سرویس‌ها و کار مستقیم با دیتابیس‌های رابطه‌ای.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- University & Competitions Block -->
+            <div class="timeline-block reveal">
+              <div class="timeline-block__header">
+                <i class="bi bi-trophy-fill"></i>
+                <h3 data-i18n="experience.uni.title">پروژه‌های دانشگاهی و مسابقات</h3>
+              </div>
+              <div class="timeline-items">
+                <!-- CTF Project -->
+                <div class="timeline-card">
+                  <div class="timeline-card__pin"></div>
+                  <div class="timeline-card__content">
+                    <div class="timeline-card__top">
+                      <h4 class="timeline-card__role" data-i18n="experience.ctf.title">پلتفرم مسابقات CTF دانشگاه</h4>
+                      <a href="https://ctf.buqaen.ac.ir/" target="_blank" rel="noopener" class="timeline-link" title="Visit CTF">
+                        <span>ctf.buqaen.ac.ir</span>
+                        <i class="bi bi-box-arrow-up-right"></i>
+                      </a>
+                    </div>
+                    <p class="timeline-card__desc" data-i18n="experience.ctf.desc">
+                      طراحی، توسعه و همکاری در راه‌اندازی بستر مسابقات فتح پرچم (CTF) در دانشگاه بزرگمهر قائنات جهت ارزیابی مهارت‌های امنیت و برنامه‌نویسی دانشجویان.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- ICPC Project -->
+                <div class="timeline-card">
+                  <div class="timeline-card__pin"></div>
+                  <div class="timeline-card__content">
+                    <div class="timeline-card__top">
+                      <h4 class="timeline-card__role" data-i18n="experience.icpc.title">سامانه مسابقات ICPC دانشگاه</h4>
+                      <a href="https://icpc.buqaen.ac.ir/" target="_blank" rel="noopener" class="timeline-link" title="Visit ICPC">
+                        <span>icpc.buqaen.ac.ir</span>
+                        <i class="bi bi-box-arrow-up-right"></i>
+                      </a>
+                    </div>
+                    <p class="timeline-card__desc" data-i18n="experience.icpc.desc">
+                      توسعه و همکاری در پیاده‌سازی سامانه و وب‌سایت برگزاری مسابقات برنامه‌نویسی دانشجویی ICPC دانشگاه بزرگمهر قائنات.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Education Feature Card -->
+          <div class="education-banner reveal">
+            <div class="education-banner__icon">
+              <i class="bi bi-mortarboard-fill"></i>
+            </div>
+            <div class="education-banner__info">
+              <span class="education-banner__tag" data-i18n="education.tag">تحصیلات دانشگاهی</span>
+              <h3 class="education-banner__degree" data-i18n="education.degree">مهندسی کامپیوتر — گرایش نرم‌افزار</h3>
+              <p class="education-banner__uni" data-i18n="education.university">دانشگاه بزرگمهر قائنات</p>
+            </div>
+            <div class="education-banner__meta">
+              <span class="education-banner__period" data-i18n="education.period">۱۴۰۱ — ۱۴۰۵</span>
+              <span class="education-banner__status" data-i18n="education.status">تکمیل شده</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY WORK WITH ME SECTION (INTERACTIVE CARDS) -->
+      <section class="section section--why-me" id="why-me">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-badge">
+              <i class="bi bi-award-fill"></i>
+              <span data-i18n="whyme.tag">مزیت‌ها</span>
+            </div>
+            <h2 class="section-title" data-i18n="whyme.title">چرا با من کار کنید؟</h2>
+            <p class="section-subtitle" data-i18n="whyme.subtitle">ویژگی‌هایی که در همکاری با من تجربه خواهید کرد</p>
+          </div>
+
+          <div class="why-cards-grid">
+            
+            <div class="why-card reveal">
+              <div class="why-card__num">01</div>
+              <div class="why-card__icon"><i class="bi bi-bullseye"></i></div>
+              <h3 class="why-card__title" data-i18n="whyme.problem.title">تمرکز بر حل مسئله واقعی</h3>
+              <p class="why-card__desc" data-i18n="whyme.problem.desc">کدنویسی فقط ابزار است؛ هدف اصلی، شناخت دقیق صورت مسئله و خلق ساده‌ترین و بهینه‌ترین راه‌حل ممکن است.</p>
+            </div>
+
+            <div class="why-card reveal">
+              <div class="why-card__num">02</div>
+              <div class="why-card__icon"><i class="bi bi-layers-half"></i></div>
+              <h3 class="why-card__title" data-i18n="whyme.stack.title">درک عمیق از تمام لایه‌های وب</h3>
+              <p class="why-card__desc" data-i18n="whyme.stack.desc">تسلط بر بک‌اند در کنار آشنایی با فرانت‌اند، دیتابیس و شبکه باعث هماهنگی بسیار روان‌تر با تیم و مدیران پروژه می‌شود.</p>
+            </div>
+
+            <div class="why-card reveal">
+              <div class="why-card__num">03</div>
+              <div class="why-card__icon"><i class="bi bi-lightning-charge"></i></div>
+              <h3 class="why-card__title" data-i18n="whyme.learn.title">یادگیری سریع تکنولوژی‌های جدید</h3>
+              <p class="why-card__desc" data-i18n="whyme.learn.desc">در صورت نیاز پروژه به یک ابزار یا کتابخانه ناآشنا، در کمترین زمان ممکن آن را یاد گرفته و به کار می‌گیرم.</p>
+            </div>
+
+            <div class="why-card reveal">
+              <div class="why-card__num">04</div>
+              <div class="why-card__icon"><i class="bi bi-hammer"></i></div>
+              <h3 class="why-card__title" data-i18n="whyme.practical.title">عمل‌گرایی و ساخت نرم‌افزار مفید</h3>
+              <p class="why-card__desc" data-i18n="whyme.practical.desc">ترجیح می‌دهم کدی بنویسم که در عمل به کار بیاید و نیاز کاربران را رفع کند، تا اینکه درگیر پیچیدگی‌های بی‌مورد شوم.</p>
+            </div>
+
+            <div class="why-card reveal">
+              <div class="why-card__num">05</div>
+              <div class="why-card__icon"><i class="bi bi-arrow-repeat"></i></div>
+              <h3 class="why-card__title" data-i18n="whyme.adapt.title">انعطاف‌پذیری و مسئولیت‌پذیری</h3>
+              <p class="why-card__desc" data-i18n="whyme.adapt.desc">شرایط پروژه‌ها و نیازمندی‌ها تغییر می‌کنند؛ من توانایی تطبیق‌پذیری سریع با شرایط جدید و ادامه مسیر را دارم.</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT & INTERACTIVE TERMINAL SECTION WITH CONTACT FORM -->
+      <section class="section section--contact" id="contact">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-badge">
+              <i class="bi bi-envelope-paper-heart-fill"></i>
+              <span data-i18n="contact.tag">تماس</span>
+            </div>
+            <h2 class="section-title" data-i18n="contact.title">بیایید با هم در ارتباط باشیم</h2>
+            <p class="section-subtitle" data-i18n="contact.subtitle">آماده دریافت پیشنهادات کاری، پروژه‌های فریلنسری و همکاری‌های فنی</p>
+          </div>
+
+          <div class="contact-grid">
+            
+            <!-- Direct Channels & Contact Form Column -->
+            <div class="contact-channels reveal">
+              
+              <!-- Direct Channels Strip -->
+              <div class="contact-cards-group">
+                <div class="contact-card">
+                  <div class="contact-card__icon"><i class="bi bi-envelope-at-fill"></i></div>
+                  <div class="contact-card__info">
+                    <span class="contact-card__label" data-i18n="contact.email">ایمیل مستقیم</span>
+                    <a href="mailto:ehkhodadust@gmail.com" class="contact-card__val">ehkhodadust@gmail.com</a>
+                  </div>
+                  <button class="btn-copy" data-copy="ehkhodadust@gmail.com" title="Copy Email" aria-label="Copy Email">
+                    <i class="bi bi-clipboard"></i>
+                  </button>
+                </div>
+
+                <div class="contact-card">
+                  <div class="contact-card__icon"><i class="bi bi-telegram"></i></div>
+                  <div class="contact-card__info">
+                    <span class="contact-card__label" data-i18n="contact.telegram">تلگرام</span>
+                    <a href="https://t.me/eh3ano_0" target="_blank" rel="noopener" class="contact-card__val" dir="ltr">@eh3ano_0</a>
+                  </div>
+                  <a href="https://t.me/eh3ano_0" target="_blank" rel="noopener" class="contact-card__action" aria-label="Open Telegram">
+                    <i class="bi bi-arrow-up-right"></i>
+                  </a>
+                </div>
+
+                <div class="contact-card">
+                  <div class="contact-card__icon"><i class="bi bi-telephone-fill"></i></div>
+                  <div class="contact-card__info">
+                    <span class="contact-card__label" data-i18n="contact.phone">تلفن همراه</span>
+                    <a href="tel:+989999018201" class="contact-card__val" dir="ltr">+98 999 901 8201</a>
+                  </div>
+                  <a href="tel:+989999018201" class="contact-card__action" aria-label="Call">
+                    <i class="bi bi-telephone-outbound"></i>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Interactive Simulated Contact Form -->
+              <form class="contact-form" id="contact-form">
+                <h3 class="contact-form__title" data-i18n="contact.formTitle">ارسال پیام مستقیم</h3>
+                
+                <div class="form-group">
+                  <input type="text" id="form-name" class="form-input" placeholder=" " required>
+                  <label for="form-name" class="form-label" data-i18n="contact.formName">نام و نام خانوادگی</label>
+                </div>
+
+                <div class="form-group">
+                  <input type="email" id="form-email" class="form-input" placeholder=" " required>
+                  <label for="form-email" class="form-label" data-i18n="contact.formEmail">آدرس ایمیل</label>
+                </div>
+
+                <div class="form-group">
+                  <textarea id="form-message" class="form-input form-textarea" placeholder=" " rows="4" required></textarea>
+                  <label for="form-message" class="form-label" data-i18n="contact.formMessage">متن پیام یا توضیحات پروژه</label>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--full btn--submit" id="form-submit-btn">
+                  <span class="btn-text" data-i18n="contact.formSubmit">ارسال پیام</span>
+                  <i class="bi bi-send-fill"></i>
+                </button>
+              </form>
+
+            </div>
+
+            <!-- Interactive Terminal Column -->
+            <div class="terminal-container reveal">
+              <div class="terminal-window">
+                <div class="terminal-bar">
+                  <div class="terminal-dots">
+                    <span class="t-dot t-dot--red"></span>
+                    <span class="t-dot t-dot--yellow"></span>
+                    <span class="t-dot t-dot--green"></span>
+                  </div>
+                  <span class="terminal-title">ehsan@archlinux: ~ (bash)</span>
+                  <button class="terminal-copy-btn" id="terminal-copy-btn" title="Copy JSON">
+                    <i class="bi bi-clipboard"></i>
+                    <span data-i18n="contact.copy">کپی</span>
+                  </button>
+                </div>
+                <div class="terminal-body" dir="ltr">
+                  <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">curl -s https://eh3ano-0.github.io/api/profile.json | jq</span></div>
+                  <pre><code id="terminal-code">{
+  <span class="t-key">"name"</span>: <span class="t-str">"Ehsan Khodadust"</span>,
+  <span class="t-key">"role"</span>: <span class="t-str">"Backend & Software Engineer"</span>,
+  <span class="t-key">"email"</span>: <span class="t-str">"ehkhodadust@gmail.com"</span>,
+  <span class="t-key">"phone"</span>: <span class="t-str">"+989999018201"</span>,
+  <span class="t-key">"location"</span>: <span class="t-str">"Iran"</span>,
+  <span class="t-key">"status"</span>: <span class="t-str">"Open to new opportunities"</span>,
+  <span class="t-key">"skills"</span>: [<span class="t-str">"PHP"</span>, <span class="t-str">"Laravel"</span>, <span class="t-str">"Python"</span>, <span class="t-str">"YOLOv5"</span>, <span class="t-str">"MySQL"</span>, <span class="t-str">"Linux"</span>],
+  <span class="t-key">"links"</span>: {
+    <span class="t-key">"github"</span>: <span class="t-str">"https://github.com/eh3ano-0"</span>,
+    <span class="t-key">"telegram"</span>: <span class="t-str">"https://t.me/eh3ano_0"</span>,
+    <span class="t-key">"youtube"</span>: <span class="t-str">"https://www.youtube.com/@eh3ano_0"</span>,
+    <span class="t-key">"linkedin"</span>: <span class="t-str">"https://www.linkedin.com/in/eh3ano-0/"</span>
+  }
+}</code></pre>
+                  <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cursor">_</span></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Master Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="#hero" class="brand-logo">
+              <span class="brand-logo__symbol">EK</span>
+              <span class="brand-logo__dot"></span>
+            </a>
+            <p class="footer-tagline" data-i18n="footer.tagline">طراحی و ساخت سیستم‌های پایدار سمت سرور و نرم‌افزارهای مدرن</p>
+          </div>
+
+          <div class="footer-socials">
+            <a href="https://github.com/eh3ano-0" target="_blank" rel="noopener" class="social-pill" aria-label="GitHub"><i class="bi bi-github"></i><span>GitHub</span></a>
+            <a href="https://t.me/eh3ano_0" target="_blank" rel="noopener" class="social-pill" aria-label="Telegram"><i class="bi bi-telegram"></i><span>Telegram</span></a>
+            <a href="https://www.youtube.com/@eh3ano_0" target="_blank" rel="noopener" class="social-pill" aria-label="YouTube"><i class="bi bi-youtube"></i><span>YouTube</span></a>
+            <a href="https://www.linkedin.com/in/eh3ano-0/" target="_blank" rel="noopener" class="social-pill" aria-label="LinkedIn"><i class="bi bi-linkedin"></i><span>LinkedIn</span></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copy">© <span id="footer-year">2026</span> <span data-i18n="footer.copyText">احسان خدادوست. تمامی حقوق محفوظ است.</span></p>
+          <a href="#hero" class="back-to-top" aria-label="Back to top">
+            <span data-i18n="footer.backToTop">بازگشت به بالا</span>
+            <i class="bi bi-arrow-up-short"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Details Glass Modal -->
+    <div class="project-modal" id="project-modal" aria-hidden="true">
+      <div class="project-modal__backdrop" id="project-modal-backdrop"></div>
+      <div class="project-modal__dialog">
+        <button class="project-modal__close" id="project-modal-close" aria-label="Close modal">
+          <i class="bi bi-x-lg"></i>
+        </button>
+        <div class="project-modal__body" id="project-modal-body">
+          <!-- Dynamic Content Injected via JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Circular Scroll Progress Ring & Back-to-Top Button -->
+    <div class="scroll-progress-btn" id="scroll-progress-btn" aria-label="Back to top" title="Back to top" role="button" tabindex="0">
+      <svg class="progress-ring" viewBox="0 0 48 48" aria-hidden="true">
+        <circle class="progress-ring__circle" stroke="currentColor" stroke-width="3" fill="transparent" r="20" cx="24" cy="24"/>
+      </svg>
+      <i class="bi bi-chevron-up"></i>
+    </div>
+
+    <!-- Toast Notification for Copy / Form Submit -->
+    <div class="toast" id="toast">
+      <i class="bi bi-check2-circle"></i>
+      <span id="toast-msg">کپی شد!</span>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
