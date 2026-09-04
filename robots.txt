@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://eh3ano-0.github.io/sitemap.xml
+Sitemap: https://eh3anm.github.io/sitemap.xml

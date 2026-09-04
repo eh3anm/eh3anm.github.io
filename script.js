@@ -10,10 +10,10 @@
 // 1. CONFIGURATION & STATE
 const CONFIG = {
   social: {
-    github: 'https://github.com/eh3ano-0',
-    telegram: 'https://t.me/eh3ano_0',
-    youtube: 'https://www.youtube.com/@eh3ano_0',
-    linkedin: 'https://www.linkedin.com/in/eh3ano-0/',
+    github: 'https://github.com/eh3anm',
+    telegram: 'https://t.me/eh3anmo',
+    youtube: 'https://www.youtube.com/@eh3anmo',
+    linkedin: 'https://www.linkedin.com/in/eh3anmo/',
     email: 'ehkhodadust@gmail.com',
     phone: '+989999018201'
   },
@@ -381,7 +381,7 @@ const PROJECTS = [
       en: "Bachelor's capstone project supervised by Dr. Gholamalinezhad. Utilizing customized YOLOv5 models and PyTorch, it detects and extracts license plates under varied lighting conditions. Features a responsive PySide6 (Qt) desktop GUI, Jalali date support, query filtering, statistical charts, Excel export, and SQLite persistence."
     },
     tech: ['Python', 'YOLOv5', 'PyTorch', 'OpenCV', 'PySide6 (Qt)', 'SQLite', 'Pandas', 'NumPy'],
-    github: 'https://github.com/eh3ano-0/AI-PLATE',
+    github: 'https://github.com/eh3anm/AI-PLATE',
     language: 'Python',
     size: 'featured'
   },
@@ -395,7 +395,7 @@ const PROJECTS = [
       en: 'A complete urban parking management application handling vehicle check-ins, rate calculations, and CRUD records with PHP and MySQL.'
     },
     tech: ['PHP', 'MySQL', 'JavaScript', 'HTML5/CSS3'],
-    github: 'https://github.com/eh3ano-0/parking-manger',
+    github: 'https://github.com/eh3anm/parking-manger',
     language: 'PHP',
     size: 'medium'
   },
@@ -409,7 +409,7 @@ const PROJECTS = [
       en: 'An offline-first cafe order registration, billing, and menu administration web panel with a modern responsive UI.'
     },
     tech: ['JavaScript', 'HTML5', 'CSS3', 'Local Storage'],
-    github: 'https://github.com/eh3ano-0/versa-cafe',
+    github: 'https://github.com/eh3anm/versa-cafe',
     language: 'JavaScript',
     size: 'medium'
   },
@@ -423,7 +423,7 @@ const PROJECTS = [
       en: 'An interactive frontend web application focusing on rich UI animations and dynamic user interactions.'
     },
     tech: ['JavaScript', 'HTML5', 'CSS3', 'Web APIs'],
-    github: 'https://github.com/eh3ano-0/DC-PLAY',
+    github: 'https://github.com/eh3anm/DC-PLAY',
     language: 'Web',
     size: 'medium'
   },
@@ -437,7 +437,7 @@ const PROJECTS = [
       en: 'Invoice and order management system with basic bookkeeping tailored for cafes using PHP and MySQL.'
     },
     tech: ['PHP', 'MySQL', 'Bootstrap'],
-    github: 'https://github.com/eh3ano-0/cafemanger',
+    github: 'https://github.com/eh3anm/cafemanger',
     language: 'PHP',
     size: 'medium'
   },
@@ -451,7 +451,7 @@ const PROJECTS = [
       en: 'Measurement calculation, inventory tracking, and sales management application built with PHP and MySQL.'
     },
     tech: ['PHP', 'MySQL', 'CRUD'],
-    github: 'https://github.com/eh3ano-0/curtainshop',
+    github: 'https://github.com/eh3anm/curtainshop',
     language: 'PHP',
     size: 'small'
   },
@@ -465,7 +465,7 @@ const PROJECTS = [
       en: 'Warehouse stock tracking system with check-in/out logging, low inventory warnings, and report generation.'
     },
     tech: ['PHP', 'MySQL'],
-    github: 'https://github.com/eh3ano-0/warehouse-mgr',
+    github: 'https://github.com/eh3anm/warehouse-mgr',
     language: 'PHP',
     size: 'small'
   },
@@ -479,7 +479,7 @@ const PROJECTS = [
       en: 'Automotive spare parts catalog and customer invoice management built with PHP and MySQL.'
     },
     tech: ['PHP', 'MySQL'],
-    github: 'https://github.com/eh3ano-0/toolshop-car',
+    github: 'https://github.com/eh3anm/toolshop-car',
     language: 'PHP',
     size: 'small'
   },
@@ -521,7 +521,7 @@ const PROJECTS = [
       en: 'Step-by-step technical guide for configuring MySQL Server and remote Workbench connections on Arch Linux.'
     },
     tech: ['Linux', 'Arch Linux', 'MySQL', 'Bash'],
-    github: 'https://github.com/eh3ano-0/arch-mysql-workbench-server-guide',
+    github: 'https://github.com/eh3anm/arch-mysql-workbench-server-guide',
     language: 'Linux',
     size: 'small'
   }
