@@ -14,6 +14,7 @@ const CONFIG = {
     telegram: 'https://t.me/eh3anmo',
     youtube: 'https://www.youtube.com/@eh3anmo',
     linkedin: 'https://www.linkedin.com/in/eh3anmo/',
+    jobvision: 'https://jobvision.ir/cv/44585359-123823',
     email: 'ehkhodadust@gmail.com',
     phone: '+989999018201'
   },
@@ -45,7 +46,7 @@ const TRANSLATIONS = {
     'lang.switch': 'EN',
 
     // Hero Section
-    'hero.badge': 'مهندس کامپیوتر و متخصص Backend',
+    'hero.badge': 'مهندس کامپیوتر • میکروکنترلر و R&D',
     'hero.greeting': 'سلام، من',
     'hero.name': 'احسان خدادوست',
     'hero.role': 'هستم',
@@ -53,6 +54,7 @@ const TRANSLATIONS = {
     'hero.description': 'مهندس نرم‌افزاری که تمرکزش روی حل مسائل واقعی، ساخت سیستم‌های پایدار و مقیاس‌پذیر و تبدیل ایده‌ها به کدهای تمیز و کارآمد است. به ابزار خاصی تعصب ندارم؛ هر نیازی را با مناسب‌ترین تکنولوژی برطرف می‌کنم.',
     'hero.stackLabel': 'تکنولوژی‌های کلیدی:',
     'hero.cta.contact': 'شروع همکاری',
+    'hero.cta.resume': 'رزومه در جاب‌ویژن',
     'hero.cta.projects': 'مشاهده پروژه‌ها',
     'hero.badge1Title': 'توسعه مطمئن',
     'hero.badge1Desc': 'Backend & APIs',
@@ -110,12 +112,16 @@ const TRANSLATIONS = {
     'skills.title': 'تکنولوژی‌ها و ابزارهای مورد استفاده',
     'skills.subtitle': 'ابزارهایی که برای ساخت سیستم‌های قدرتمند و پایدار استفاده می‌کنم',
     'skills.group.core': 'زبان‌های اصلی برنامه‌نویسی',
+    'skills.group.embedded': 'میکروکنترلر و سخت‌افزار',
     'skills.group.backend': 'فریم‌ورک‌های Backend',
     'skills.group.frontend': 'فرانت‌اند و رابط کاربری',
     'skills.group.db': 'پایگاه داده‌ها',
     'skills.group.ai': 'هوش مصنوعی و بینایی ماشین',
     'skills.group.tools': 'ابزارهای مهندسی و سرور',
     'skills.group.other': 'سایر زمینه‌ها و مهارت‌ها',
+    'skills.badge.core': 'اصلی',
+    'skills.badge.system': 'سیستمی',
+    'skills.badge.hardware': 'سخت‌افزار',
 
     // Projects Section
     'projects.tag': 'نمونه‌کارها',
@@ -136,7 +142,11 @@ const TRANSLATIONS = {
     'experience.tag': 'سوابق',
     'experience.title': 'تجربه حرفه‌ای و فعالیت‌های دانشگاهی',
     'experience.subtitle': 'مسیر کاری و پروژه‌های شاخص در مقیاس دانشگاهی و شرکتی',
-    'experience.work.title': 'سوابق کاری',
+    'experience.work.title': 'سوابق کاری و فعالیت‌های صنعتی',
+    'experience.teska.company': 'شرکت تسکا صنعت آراد (Teska Sanat Arad)',
+    'experience.teska.role': 'مهندس میکروکنترلر و R&D',
+    'experience.teska.status': 'مشغول به کار (جاری)',
+    'experience.teska.desc': 'طراحی و پیاده‌سازی سیستم‌های تعبیه‌شده مبتنی بر میکروکنترلر، برنامه‌نویسی میکروکنترلرها با زبان‌های C و C++، طراحی شماتیک و بردهای مدار چاپی (PCB) با آلتیوم دیزاینر (Altium Designer)، شبیه‌سازی و تست در پروتئوس (Proteus) و تحقیق و توسعه سخت‌افزارهای صنعتی.',
     'experience.rabo.role': 'توسعه‌دهنده Backend',
     'experience.rabo.company': 'شرکت رابو (Rabo)',
     'experience.rabo.desc': 'توسعه سامانه‌های پایدار سمت سرور با فریم‌ورک لاراول (Laravel) و مدیریت و توسعه پروژه‌های وردپرسی. پیاده‌سازی منطق‌های تجاری، ساخت API برای سرویس‌ها و کار مستقیم با دیتابیس‌های رابطه‌ای.',
@@ -173,6 +183,7 @@ const TRANSLATIONS = {
     'contact.title': 'بیایید با هم در ارتباط باشیم',
     'contact.subtitle': 'آماده دریافت پیشنهادات کاری، پروژه‌های فریلنسری و همکاری‌های فنی',
     'contact.email': 'ایمیل مستقیم',
+    'contact.cv': 'رزومه تایید شده در جاب‌ویژن',
     'contact.telegram': 'تلگرام',
     'contact.phone': 'تلفن همراه',
     'contact.copy': 'کپی',
@@ -209,7 +220,7 @@ const TRANSLATIONS = {
     'lang.switch': 'FA',
 
     // Hero Section
-    'hero.badge': 'Computer Engineer & Backend Specialist',
+    'hero.badge': 'Computer Engineer • Microcontroller & R&D',
     'hero.greeting': "Hi, I'm",
     'hero.name': 'Ehsan Khodadust',
     'hero.role': '',
@@ -217,6 +228,7 @@ const TRANSLATIONS = {
     'hero.description': 'A software engineer focused on solving real-world problems, architecting robust & scalable server-side systems, and turning complex ideas into clean, efficient code. Pragmatic with tools — always picking the best technology for the job.',
     'hero.stackLabel': 'Key Technologies:',
     'hero.cta.contact': 'Hire Me',
+    'hero.cta.resume': 'View CV (Jobvision)',
     'hero.cta.projects': 'View Projects',
     'hero.badge1Title': 'Solid Engineering',
     'hero.badge1Desc': 'Backend & APIs',
@@ -277,6 +289,7 @@ const TRANSLATIONS = {
     'skills.title': 'Technologies & Toolstack',
     'skills.subtitle': 'The trusted tools I use to build scalable, resilient software solutions',
     'skills.group.core': 'Core Programming Languages',
+    'skills.group.embedded': 'Embedded Systems & Hardware',
     'skills.group.backend': 'Backend Frameworks',
     'skills.group.frontend': 'Frontend & Interface',
     'skills.group.db': 'Databases & Storage',
@@ -285,6 +298,7 @@ const TRANSLATIONS = {
     'skills.group.other': 'Other Technical Skills',
     'skills.badge.core': 'Core',
     'skills.badge.system': 'System',
+    'skills.badge.hardware': 'Hardware',
 
     // Projects Section
     'projects.tag': 'Portfolio',
@@ -304,8 +318,12 @@ const TRANSLATIONS = {
     // Experience Section
     'experience.tag': 'Experience',
     'experience.title': 'Professional History & University Projects',
-    'experience.subtitle': 'Career milestones and notable enterprise & academic platform implementations',
-    'experience.work.title': 'Work Experience',
+    'experience.subtitle': 'Career milestones and industrial & academic platform implementations',
+    'experience.work.title': 'Work Experience & Industrial Roles',
+    'experience.teska.company': 'Teska Sanat Arad Co.',
+    'experience.teska.role': 'Microcontroller & R&D Engineer',
+    'experience.teska.status': 'Current Role',
+    'experience.teska.desc': 'Designing and developing microcontroller-based embedded systems, firmware development in C and C++, schematic and PCB layout design using Altium Designer, circuit simulation and verification in Proteus, and R&D for next-generation industrial hardware solutions.',
     'experience.rabo.role': 'Backend Developer',
     'experience.rabo.company': 'Rabo Company',
     'experience.rabo.desc': 'Developed high-stability server-side platforms using the Laravel framework and maintained enterprise WordPress systems. Implemented core business logic, built integration APIs, and managed relational database schemas.',
@@ -342,6 +360,7 @@ const TRANSLATIONS = {
     'contact.title': "Let's Build Something Great",
     'contact.subtitle': 'Open to full-time roles, freelance backend contracts, and technical collaborations',
     'contact.email': 'Direct Email',
+    'contact.cv': 'Verified CV on Jobvision',
     'contact.telegram': 'Telegram',
     'contact.phone': 'Mobile Phone',
     'contact.copy': 'Copy',
@@ -484,31 +503,51 @@ const PROJECTS = [
     size: 'small'
   },
   {
-    id: 'arduino-counter',
+    id: 'smart-sports-scoreboard',
     featured: false,
     category: 'other',
-    title: { fa: 'شمارنده هوشمند بازی با آردوینو', en: 'Arduino Game Score Counter' },
-    description: {
-      fa: 'پروژه سخت‌افزاری میکروکنترلر آردوینو و C++ برای ثبت و نمایش امتیازات بازی به همراه نمایشگر سون‌سگمنت.',
-      en: 'Microcontroller hardware project using Arduino and C++ for automated real-time game score tracking on 7-segment displays.'
+    title: {
+      fa: 'تابلو هوشمند مسابقات ورزشی (Smart Sports Scoreboard)',
+      en: 'Dual-Arduino Smart Sports Scoreboard & Match System'
     },
-    tech: ['Arduino', 'C++', 'Hardware', 'Microcontrollers'],
-    github: null,
+    description: {
+      fa: 'سامانه هوشمند و صنعتی ثبت و نمایش نتایج مسابقات ورزشی مبتنی بر پردازش موازی دو میکروکنترلر آردوینو (Master-Slave با ارتباط UART)، سون‌سگمنت‌های مالتی‌پلکس، LCD، کی‌پد، حافظه EEPROM و شبیه‌سازی کامل در پروتئوس.',
+      en: 'Dual-Arduino sports scoreboard & match management system with Master-Slave UART architecture, multiplexed 7-segment displays, 16x2 LCD, keypad, non-volatile EEPROM storage, and Proteus simulation.'
+    },
+    tech: ['Arduino', 'C/C++', 'Proteus', 'UART', 'Embedded Systems', 'Digital Logic', 'EEPROM'],
+    github: 'https://github.com/eh3anm/smart-sports-scoreboard',
     language: 'C++',
-    size: 'small'
+    size: 'medium'
   },
   {
-    id: 'data-mining',
+    id: 'student-academic-performance-datamining',
     featured: false,
     category: 'other',
-    title: { fa: 'تحلیل داده و داده‌کاوی دانشگاهی', en: 'Academic Data Mining & Analytics' },
-    description: {
-      fa: 'پروژه تحلیل الگوریتم‌های کلاسیفیکاسیون و خوشه‌بندی روی دیتاست‌های واقعی با RapidMiner.',
-      en: 'Data mining and predictive analytics project evaluating classification and clustering algorithms using RapidMiner.'
+    title: {
+      fa: 'داده‌کاوی عملکرد تحصیلی دانشجویان و پیش‌بینی مشروطی',
+      en: 'Student Academic Performance & Probation Risk Analytics'
     },
-    tech: ['RapidMiner', 'Data Analytics', 'Machine Learning'],
-    github: null,
+    description: {
+      fa: 'پروژه داده‌کاوی دانشگاهی برای تحلیل عادات مطالعه و شناسایی زودهنگام دانشجویان در معرض خطر مشروطی با الگوریتم‌های درخت تصمیم (Decision Tree) و خوشه‌بندی K-Means در RapidMiner.',
+      en: 'Academic predictive data mining project analyzing study habits and forecasting academic probation risks using Decision Tree classification and K-Means clustering in RapidMiner.'
+    },
+    tech: ['RapidMiner', 'Data Mining', 'Decision Tree', 'K-Means', 'Analytics'],
+    github: 'https://github.com/eh3anm/student-academic-performance-datamining',
     language: 'Data',
+    size: 'medium'
+  },
+  {
+    id: 'skill-antygravity-agent',
+    featured: false,
+    category: 'other',
+    title: { fa: 'یکپارچه‌ساز ایجنت Antigravity', en: 'SKILL-ANTYGRAVITY-AGENT CLI' },
+    description: {
+      fa: 'پکیج ارتباطی و یکپارچه‌سازی ایجنت‌های هوش مصنوعی Antigravity با مسیر محلی /.agent جهت نصب و اجرای خودکار مهارت‌ها.',
+      en: 'CLI utility connecting Antigravity AI agents with local (/.agent) directories for seamless package management and automation.'
+    },
+    tech: ['Node.js', 'AI Agents', 'Automation', 'CLI'],
+    github: 'https://github.com/eh3anm/SKILL-ANTYGRAVITY-AGENT',
+    language: 'JavaScript',
     size: 'small'
   },
   {
@@ -725,21 +764,22 @@ function initCustomCursor() {
 let typewriterTimeout = null;
 const ROLES = {
   fa: [
-    'سیستم‌های Backend و API',
-    'wordpress  و پلاگین نویسی',
-    'front & UI/UX',
-    'نرم‌افزارهای مقیاس‌پذیر و پایدار',
-    'فریم‌ورک‌های Laravel و Python',
-    'مدل‌های هوش مصنوعی و YOLO',
-    
+    'میکروکنترلر و سیستم‌های تعبیه‌شده (R&D)',
+    'طراحی بردهای الکترونیکی و مدار چاپی (Altium)',
+    'سیستم‌های پایدار Backend و REST API',
+    'برنامه‌نویسی سیستمی با زبان C و C++',
+    'فریم‌ورک‌های مدرن Laravel و Python',
+    'مدل‌های هوش مصنوعی و بینایی ماشین (YOLO)',
+    'طراحی رابط کاربری و تجربه کاربری (UI/UX)'
   ],
   en: [
-    'Backend Systems & REST APIs',
-    'Wordpress & plugin ',
-    'front & UI/UX',
-    'Scalable & Resilient Software',
-    'Laravel & Python Frameworks',
-    'AI & Computer Vision Models'
+    'Microcontroller & Embedded Systems (R&D)',
+    'Hardware & PCB Layout (Altium Designer)',
+    'High-Performance Backend & REST APIs',
+    'Systems Programming with C & C++',
+    'Modern Laravel & Python Ecosystem',
+    'AI & Computer Vision Models (YOLOv5)',
+    'Modern UI/UX & Responsive Frontends'
   ]
 };
 
@@ -783,21 +823,27 @@ function restartTypewriter() {
 // 10. HERO TICKER SUBTITLE STREAM ENGINE
 const TICKER_ITEMS = {
   fa: [
-    { icon: 'bi-server', text: 'توسعه معماری Backend' },
-    { icon: 'bi-eye-fill', text: 'بینایی ماشین و YOLOv5' },
-    { icon: 'bi-shield-check', text: 'طراحی امن RESTful API' },
-    { icon: 'bi-ubuntu', text: 'لینوکس و خط فرمان سرور' },
-    { icon: 'bi-database-fill', text: 'بهینه‌سازی دیتابیس‌های رابطه‌ای' },
+    { icon: 'bi-cpu-fill', text: 'مهندسی میکروکنترلر و R&D در شرکت تسکا صنعت آراد' },
+    { icon: 'bi-motherboard-fill', text: 'طراحی بردهای الکترونیکی و مدار چاپی (Altium Designer)' },
+    { icon: 'bi-code-slash', text: 'برنامه‌نویسی سخت‌افزار و سیستم با زبان C و C++' },
+    { icon: 'bi-server', text: 'توسعه معماری Backend و سیستم‌های سمت سرور' },
     { icon: 'bi-lightning-fill', text: 'فریم‌ورک‌های مدرن Laravel & Django' },
+    { icon: 'bi-eye-fill', text: 'بینایی ماشین و یادگیری عمیق (YOLOv5 & PyTorch)' },
+    { icon: 'bi-shield-check', text: 'طراحی امن RESTful API' },
+    { icon: 'bi-ubuntu', text: 'محیط لینوکس و ابزارهای خط فرمان سرور' },
+    { icon: 'bi-database-fill', text: 'بهینه‌سازی دیتابیس‌های رابطه‌ای MySQL' },
     { icon: 'bi-mortarboard-fill', text: 'مهندسی کامپیوتر — دانشگاه بزرگمهر قائنات' }
   ],
   en: [
-    { icon: 'bi-server', text: 'Backend Systems Architecture' },
-    { icon: 'bi-eye-fill', text: 'Computer Vision & YOLOv5' },
-    { icon: 'bi-shield-check', text: 'Secure RESTful APIs' },
-    { icon: 'bi-ubuntu', text: 'Linux & Server Administration' },
-    { icon: 'bi-database-fill', text: 'Relational Database Optimization' },
+    { icon: 'bi-cpu-fill', text: 'Microcontroller & R&D Engineering at Teska Sanat Arad' },
+    { icon: 'bi-motherboard-fill', text: 'Schematic & PCB Layout (Altium Designer)' },
+    { icon: 'bi-code-slash', text: 'Firmware & Systems Programming in C & C++' },
+    { icon: 'bi-server', text: 'Backend Systems Architecture & APIs' },
     { icon: 'bi-lightning-fill', text: 'Modern Laravel & Python Ecosystem' },
+    { icon: 'bi-eye-fill', text: 'Computer Vision & Deep Learning (YOLOv5)' },
+    { icon: 'bi-shield-check', text: 'Secure High-Throughput RESTful APIs' },
+    { icon: 'bi-ubuntu', text: 'Linux Environment & Server Administration' },
+    { icon: 'bi-database-fill', text: 'Relational Database Optimization' },
     { icon: 'bi-mortarboard-fill', text: 'B.Sc. Software Engineering' }
   ]
 };
@@ -1250,39 +1296,6 @@ function showToast(message) {
   }, 2800);
 }
 
-function initContactForm() {
-  const form = document.getElementById('contact-form');
-  const submitBtn = document.getElementById('form-submit-btn');
-  if (!form || !submitBtn) return;
-
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const originalBtnHTML = submitBtn.innerHTML;
-
-    // Loading State
-    submitBtn.innerHTML = `
-      <span class="spinner-border spinner-border-sm" role="status" aria-hidden="true" style="display:inline-block; width:16px; height:16px; border:2px solid #fff; border-top-color:transparent; border-radius:50%; animation:spin 0.6s linear infinite;"></span>
-      <span>${currentLang === 'fa' ? 'در حال ثبت...' : 'Submitting...'}</span>
-    `;
-    submitBtn.disabled = true;
-
-    // Simulate 0.7s network request
-    setTimeout(() => {
-      form.reset();
-      submitBtn.innerHTML = `
-        <i class="bi bi-check-circle-fill"></i>
-        <span>${currentLang === 'fa' ? 'ارسال شد!' : 'Sent!'}</span>
-      `;
-      showToast(TRANSLATIONS[currentLang]['contact.formSuccess']);
-
-      setTimeout(() => {
-        submitBtn.innerHTML = originalBtnHTML;
-        submitBtn.disabled = false;
-      }, 2500);
-    }, 700);
-  });
-}
-
 function initClipboard() {
   document.querySelectorAll('[data-copy]').forEach(btn => {
     btn.addEventListener('click', (e) => {
@@ -1295,16 +1308,6 @@ function initClipboard() {
       }
     });
   });
-
-  const termBtn = document.getElementById('terminal-copy-btn');
-  const termCode = document.getElementById('terminal-code');
-  if (termBtn && termCode) {
-    termBtn.addEventListener('click', () => {
-      navigator.clipboard.writeText(termCode.innerText).then(() => {
-        showToast(currentLang === 'fa' ? 'اطلاعات در کلیپ‌بورد کپی شد!' : 'JSON copied to clipboard!');
-      });
-    });
-  }
 }
 
 // 20. MASTER INITIALIZATION ON DOM READY
@@ -1333,6 +1336,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initModalListeners();
   initScrollReveal();
   initScrollProgress();
-  initContactForm();
   initClipboard();
 });
